@@ -1,7 +1,7 @@
 {
   "title": "Microsoft Ignite 2026 session summaries",
   "language": "ko",
-  "evidence_cutoff": "2026-11-20 PST",
+  "evidence_cutoff": "2026-12-02 PST",
   "sessions": [
     {
       "code": "BRK240",
@@ -713,6 +713,10 @@
         [
           "볼터스 클루버 기업 정보",
           "https://www.wolterskluwer.com/en/contact-us"
+        ],
+        [
+          "공식 YouTube 본편",
+          "https://www.youtube.com/watch?v=EsnBWPtrIqk"
         ]
       ],
       "session_url": "https://ignite.microsoft.com/en-US/sessions/1787856629108001E3Up-1791588323549001CZ65",
@@ -732,6 +736,10 @@
         [
           "공식 행사 다시보기",
           "https://medius.microsoft.com/Embed/video-nc/4f0b46b4-8e3b-4539-adc3-8ae01a6d2835"
+        ],
+        [
+          "공식 YouTube 본편",
+          "https://www.youtube.com/watch?v=ip7Nx8MLxzs"
         ]
       ],
       "session_url": "https://ignite.microsoft.com/en-US/sessions/1787856579574001Ettf-1791588274282001CUNE",
@@ -767,6 +775,10 @@
         [
           "메르세데스-벤츠 그룹 기업 정보",
           "https://group.mercedes-benz.com/contact/"
+        ],
+        [
+          "공식 YouTube 본편",
+          "https://www.youtube.com/watch?v=Km14Whr8TyM"
         ]
       ],
       "session_url": "https://ignite.microsoft.com/en-US/sessions/1787856653112001EXqY-1791588307345001C7zd",
@@ -790,6 +802,10 @@
         [
           "Forrester 연구 보고서",
           "https://tei.forrester.com/go/microsoft/aiskillingportfolio/?lang=en-us"
+        ],
+        [
+          "공식 YouTube 본편",
+          "https://www.youtube.com/watch?v=dGg6Wi_MJuA"
         ]
       ],
       "session_url": "https://ignite.microsoft.com/en-US/sessions/1787856589237001E1WX-1791588087938001Cz5F",
@@ -817,6 +833,10 @@
         [
           "Harvey 회사 소개",
           "https://www.harvey.ai/company"
+        ],
+        [
+          "공식 YouTube 본편",
+          "https://www.youtube.com/watch?v=PYQQvzkmPWM"
         ]
       ],
       "session_url": "https://ignite.microsoft.com/en-US/sessions/1787856637461001ETKM-1791588350040001CQCY",
@@ -836,6 +856,10 @@
         [
           "공식 다시보기",
           "https://medius.microsoft.com/Embed/video-nc/757f2f1e-0afd-47f9-b385-62ed3cbdde91"
+        ],
+        [
+          "공식 YouTube 본편",
+          "https://www.youtube.com/watch?v=eiZXgfWWAnw"
         ]
       ],
       "session_url": "https://ignite.microsoft.com/en-US/sessions/1787856612609001ExWS-1791588098847001C5fK",

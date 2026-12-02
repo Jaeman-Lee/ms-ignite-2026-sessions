@@ -1,6 +1,6 @@
 # Microsoft Ignite 2026 · 전체 세션 요약
 
-공식 방송·녹화 기반 34개와 공식 실습자료 기반 2개를 한 문서로 모았습니다. 2026년 11월 20일 PST까지 수집한 자료 기준입니다. [세션 목록](README.md) · [소개만 확보한 세션](PREVIEWS.md)
+공식 방송·녹화 기반 34개와 공식 실습자료 기반 2개를 한 문서로 모았습니다. 2026년 12월 2일 PST까지 확인한 자료 기준입니다. [세션 목록](README.md) · [소개만 확보한 세션](PREVIEWS.md)
 
 [BRK240](#brk240) · [BRK441](#brk441) · [BRK548](#brk548) · [BRKSP630](#brksp630) · [INV640](#inv640) · [INV643](#inv643) · [KEY01](#key01) · [LIVE50](#live50) · [LIVE51](#live51) · [LIVE52](#live52) · [LIVE53](#live53) · [OD1931](#od1931) · [ODSP2172](#odsp2172) · [ODSP2215](#odsp2215) · [ODSP2235](#odsp2235) · [ODSP2244](#odsp2244) · [THR1014](#thr1014) · [BRK247](#brk247) · [BRK272](#brk272) · [BRK533](#brk533) · [BRKSP610](#brksp610) · [KEY02](#key02) · [LIVE54](#live54) · [LIVE55](#live55) · [BRK442](#brk442) · [LAB723](#lab723) · [LABSP830](#labsp830) · [BRK473](#brk473) · [BRK525](#brk525) · [BRK368](#brk368) · [THR882](#thr882) · [THR945](#thr945) · [BRK422](#brk422) · [BRK260](#brk260) · [THRSP1102](#thrsp1102) · [BRK443](#brk443)
 
@@ -722,10 +722,13 @@ PostgreSQL 운영 환경의 분산과 이관 검증
 
 ### 확인 범위
 
-공식 행사 다시보기 화면과 영어 자막 표본을 대조했다. 메모리와 실행 시간은 한 고객의 발표 수치이며 동시 부하와 비교 조건은 충분히 공개되지 않았다. PR 병합이나 운영 DB 변경 실행은 확인되지 않았다. 공식 YouTube 본편은 확인 대기다.
+공식 행사 다시보기 화면과 영어 자막 표본을 대조했다. 메모리와 실행 시간은 한 고객의 발표 수치이며 동시 부하와 비교 조건은 충분히 공개되지 않았다. PR 병합이나 운영 DB 변경 실행은 확인되지 않았다.
+
+고객 발표는 복원 후 `ANALYZE`를 누락한 사례(15:49–16:19)와 재균형을 위해 앱을 중단한 사례(21:27–22:04)를 추가로 설명했다. YouTube의 공식 업로드를 확인했다. 본문과 표기 시각은 같은 회차의 공식 행사 다시보기와 영어 자막을 기준으로 한다.
 
 ### 공식 근거
 
+- [공식 YouTube 본편](https://www.youtube.com/watch?v=EsnBWPtrIqk)
 - [공식 세션](https://ignite.microsoft.com/en-US/sessions/1787856629108001E3Up-1791588323549001CZ65)
 - [공식 행사 다시보기](https://medius.microsoft.com/Embed/video-nc/f15a59e7-e2c1-4c03-b39f-6244732c2cff)
 - [볼터스 클루버 기업 정보](https://www.wolterskluwer.com/en/contact-us)
@@ -746,10 +749,13 @@ DB 장애 근거 수집과 승인 기반 복구
 
 ### 확인 범위
 
-공식 행사 영상의 화면과 슬라이드를 확인했다. 확인한 영어 자막 구간은 비어 있었다. 모의 시연에서 실 DB 수정이나 운영 장애 복구 결과는 검증되지 않았다. 공식 YouTube 본편은 확인 대기다.
+공식 행사 영상의 화면, 슬라이드와 영어 자막을 확인했다. 모의 시연에서 실 DB 수정이나 운영 장애 복구 결과는 검증되지 않았다.
+
+영어 자막 03:28–05:12에서 Database Agent를 제한적 공개 Preview로 설명했다. 24:10–24:30에는 당시 에이전트가 DB에 직접 접근해 수정하지 않는다고 명시했다. YouTube의 공식 업로드를 확인했다. 본문과 표기 시각은 같은 회차의 공식 행사 다시보기와 영어 자막을 기준으로 한다.
 
 ### 공식 근거
 
+- [공식 YouTube 본편](https://www.youtube.com/watch?v=ip7Nx8MLxzs)
 - [공식 세션](https://ignite.microsoft.com/en-US/sessions/1787856579574001Ettf-1791588274282001CUNE)
 - [공식 행사 다시보기](https://medius.microsoft.com/Embed/video-nc/4f0b46b4-8e3b-4539-adc3-8ae01a6d2835)
 
@@ -767,10 +773,13 @@ DB 장애 근거 수집과 승인 기반 복구
 
 ### 확인 범위
 
-공식 행사 다시보기 화면과 영어 자막 표본을 확인했다. 출처 연결과 조기경보는 공동 발표와 시연으로 확인됐다. 분석 대상 기업의 도입, 자체 모델 학습, 운영 성과, 기능별 출시 상태는 별도 확인이 필요하다. 이 회차의 공식 YouTube 본편은 미확인이다.
+공식 행사 다시보기 화면과 영어 자막 표본을 확인했다. 출처 연결과 조기경보는 공동 발표와 시연으로 확인됐다. 분석 대상 기업의 도입, 자체 모델 학습, 운영 성과, 기능별 출시 상태는 별도 확인이 필요하다.
+
+공동 시연은 Excel에 무디스 데이터셋 네 개를 연결했다(21:56–22:25). 질의응답은 연결 수에 더해 최종 리서치 산출물로 가치를 판단하자고 설명했다(33:29–34:14). YouTube의 공식 업로드를 확인했다. 본문과 표기 시각은 같은 회차의 공식 행사 다시보기와 영어 자막을 기준으로 한다.
 
 ### 공식 근거
 
+- [공식 YouTube 본편](https://www.youtube.com/watch?v=Km14Whr8TyM)
 - [공식 세션](https://ignite.microsoft.com/en-US/sessions/1787856653112001EXqY-1791588307345001C7zd)
 - [공식 행사 다시보기](https://medius.microsoft.com/Embed/video-nc/22c4c2a1-4acf-4091-b3c8-dc4eaacd6a5f)
 - [무디스 발표자 소개](https://ignite.microsoft.com/en-US/speakers/177730559163ignite27-1791219976569001gWDi)
@@ -798,8 +807,11 @@ AI 교육의 효과를 실제 업무에서 확인하기
 
 공식 녹화의 영어 자막과 Forrester 보고서를 대조했다. 3,750만 달러는 가상 기업의 모형에서 위험을 반영한 편익 추정치다. 이 모형은 비용을 계산에 넣지 않아 투자수익률과 투자금 회수 기간을 제시하지 않았다.
 
+18:33–20:05에서 발표자는 업무 책임자, 우선 업무, 실습 과정, 기준 지표를 정하고 실제 업무가 어떻게 바뀌는지 추적하자고 제안했다. YouTube의 공식 업로드를 확인했다. 본문과 표기 시각은 같은 회차의 공식 행사 다시보기와 영어 자막을 기준으로 한다.
+
 ### 공식 근거
 
+- [공식 YouTube 본편](https://www.youtube.com/watch?v=dGg6Wi_MJuA)
 - [Microsoft Ignite 공식 세션](https://ignite.microsoft.com/en-US/sessions/1787856589237001E1WX-1791588087938001Cz5F)
 - [공식 다시보기](https://medius.microsoft.com/Embed/video-nc/35d9faa5-1959-4ac1-81a8-46f56254b661)
 - [Forrester 연구 보고서](https://tei.forrester.com/go/microsoft/aiskillingportfolio/?lang=en-us)
@@ -822,10 +834,13 @@ AKS에서 오픈웨이트 모델·후속 학습·에이전트 운영
 
 ### 확인 범위
 
-공식 다시보기의 화면과 영어 자막 표본을 대조했다. AKS AI Manager와 관리형 KubeRay 확장은 발표에서 Public Preview로 소개됐다. Harvey 자체 운영 설명과 제품 복구 시연이 포함된다. 금융권 도입 성과나 동일 SLO에서의 비용·품질 비교는 미확인이다. 공식 YouTube 본편은 미확인이다.
+공식 다시보기의 화면과 영어 자막 표본을 대조했다. AKS AI Manager와 관리형 KubeRay 확장은 발표에서 Public Preview로 소개됐다. Harvey 자체 운영 설명과 제품 복구 시연이 포함된다. 금융권 도입 성과나 동일 SLO에서의 비용·품질 비교는 미확인이다.
+
+16:43–17:03의 후속 학습 흐름에서 TauGrid가 Kueue 스케줄링, KubeRay 분산 실행, 노드 GPU 지표를 묶었다. 18:46–22:42의 COBOL 후속 학습 시연은 동일 조건의 비교 비용이나 품질 개선 폭을 확정하는 벤치마크를 제시하지 않았다. YouTube의 공식 업로드를 확인했다. 본문과 표기 시각은 같은 회차의 공식 행사 다시보기와 영어 자막을 기준으로 한다.
 
 ### 공식 근거
 
+- [공식 YouTube 본편](https://www.youtube.com/watch?v=PYQQvzkmPWM)
 - [공식 세션](https://ignite.microsoft.com/en-US/sessions/1787856637461001ETKM-1791588350040001CQCY)
 - [공식 다시보기](https://medius.microsoft.com/Embed/video-nc/4ee8e26b-9898-4cdf-b934-b87ed106a553)
 - [Microsoft AKS 발표](https://techcommunity.microsoft.com/blog/appsonazureblog/run-models-and-agents-on-your-own-kubernetes-clusters-aks-at-microsoft-ignite-20/4573912)
@@ -849,10 +864,13 @@ AI FinOps에서 사용료를 업무 성과에 연결하기
 
 ### 확인 범위
 
-공식 다시보기의 화면과 영어 자막 표본을 대조했다. 크레딧·부서 비용과 실제 업무 성과는 다른 지표다. 시연은 운영 환경의 절감액이나 효과를 입증하지 않는다. 공식 YouTube 본편은 미확인이다.
+공식 다시보기의 화면과 영어 자막 표본을 대조했다. 크레딧·부서 비용과 실제 업무 성과는 다른 지표다. 시연은 운영 환경의 절감액이나 효과를 입증하지 않는다.
+
+35:17–36:01에서는 모델 사용 비중을 바꿔 비용 예측을 다시 실행했다. 같은 업무 표본에서 품질을 유지했는지에 대한 비교 결과는 확인 범위에 없다. YouTube의 공식 업로드를 확인했다. 본문과 표기 시각은 같은 회차의 공식 행사 다시보기와 영어 자막을 기준으로 한다.
 
 ### 공식 근거
 
+- [공식 YouTube 본편](https://www.youtube.com/watch?v=eiZXgfWWAnw)
 - [공식 세션](https://ignite.microsoft.com/en-US/sessions/1787856612609001ExWS-1791588098847001C5fK)
 - [공식 다시보기](https://medius.microsoft.com/Embed/video-nc/757f2f1e-0afd-47f9-b385-62ed3cbdde91)
 
